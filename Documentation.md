@@ -1,4 +1,4 @@
-# button
+# range
 
 Используется для создания HTML 5 слайдера типа ```<input type="range">```
 
